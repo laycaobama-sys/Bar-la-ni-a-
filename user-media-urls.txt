@@ -1,0 +1,72 @@
+Uploading file (webdev private): IMG_2805.JPG (size: 879965 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/IMG_2805_23f2860d.JPG
+Uploading file (webdev private): IMG_2806.JPG (size: 736114 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/IMG_2806_4e3d3b63.JPG
+Uploading file (webdev private): IMG_2807.JPG (size: 774975 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/IMG_2807_a3ddbf1c.JPG
+Uploading file (webdev private): IMG_2808.JPG (size: 249405 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/IMG_2808_1b52c13b.JPG
+Uploading file (webdev private): IMG_2809.JPG (size: 162683 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/IMG_2809_8293606f.JPG
+Uploading file (webdev private): IMG_2810.JPG (size: 248382 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/IMG_2810_8ad577a8.JPG
+Uploading file (webdev private): 01-torreznos-producto_18s_576x1024.mp4 (size: 4408318 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/01-torreznos-producto_18s_576x1024_31f21377.mp4
+Uploading file (webdev private): 02-barra-cerveza-terraza_16s_576x1024.mp4 (size: 4367165 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/02-barra-cerveza-terraza_16s_576x1024_31b4ad14.mp4
+Uploading file (webdev private): 03-cocteleria-margaritas_10s_576x1024.mp4 (size: 2297879 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/03-cocteleria-margaritas_10s_576x1024_732cd7fe.mp4
+Uploading file (webdev private): 04-desayunos-terraza_24s_576x1024.mp4 (size: 9201584 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/04-desayunos-terraza_24s_576x1024_63a6f4ea.mp4
+Uploading file (webdev private): 05-barra-conversacion_9s_576x1024.mp4 (size: 941324 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/05-barra-conversacion_9s_576x1024_3950f3b0.mp4
+Uploading file (webdev private): 06-brindis-ambiente_6s_576x1024.mp4 (size: 946917 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/06-brindis-ambiente_6s_576x1024_469d8b45.mp4
+Uploading file (webdev private): SnapInsta.to_AQNRt28Y1_2Czp2mi9KZCp8FZxwStg7ILw7Rt7-Qt-hRxK0jJ9NWtSuBgWPfRdPTXQIGdi28FqZST5QmDPQZrJyH8y-jTFtr7B6x08U.mp4 (size: 1845308 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/SnapInsta.to_AQNRt28Y1_2Czp2mi9KZCp8FZxwStg7ILw7Rt7-Qt-hRxK0jJ9NWtSuBgWPfRdPTXQIGdi28FqZST5QmDPQZrJyH8y-jTFtr7B6x08U_3d8dd09b.mp4
+Uploading file (webdev private): SnapInsta.to_AQNfuM8tO1UNuOl5l9tFUcf_M38Ntcln976y8tLlr0mVYUyZQG_5-MyRKhnHpg2eSMhMszGBMWkmucLQKz-u03o.mp4 (size: 584251 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/SnapInsta.to_AQNfuM8tO1UNuOl5l9tFUcf_M38Ntcln976y8tLlr0mVYUyZQG_5-MyRKhnHpg2eSMhMszGBMWkmucLQKz-u03o_e7e41df5.mp4
+Uploading file (webdev private): SnapInsta.to_AQNvdB-q-94kYDJboOmsGS9Yf-4D9VhZVIU1TLNCPLbQpG8GXfg66n4VHZ4JhcdEbgBuEe5bsxfJtJRwJJHaO7AO_4CXsQGUBFozUpo.mp4 (size: 2525452 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/SnapInsta.to_AQNvdB-q-94kYDJboOmsGS9Yf-4D9VhZVIU1TLNCPLbQpG8GXfg66n4VHZ4JhcdEbgBuEe5bsxfJtJRwJJHaO7AO_4CXsQGUBFozUpo_1e599023.mp4
+Uploading file (webdev private): SnapInsta.to_AQOe6GBdzQzxHDaWt31gcMBvY1XuaRhzytC_4S7Ru9HOt_MeIIJ2Lti065GPQLST42O8mUWrdWdvMuMW59P8vh0MpxbOord2J2vAT0Y.mp4 (size: 405145 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/SnapInsta.to_AQOe6GBdzQzxHDaWt31gcMBvY1XuaRhzytC_4S7Ru9HOt_MeIIJ2Lti065GPQLST42O8mUWrdWdvMuMW59P8vh0MpxbOord2J2vAT0Y_33e05695.mp4
+Uploading file (webdev private): SnapInsta.to_AQPbrGpk1TJdHje9QRqZG9DId4xS5_oDhoh5bMxjVuE25ervMeP2ivtaSpyEuh0-CABbnVLmvIqg--Lp0J3yaY7RL01BMyEj5btYREE.mp4 (size: 4285974 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/SnapInsta.to_AQPbrGpk1TJdHje9QRqZG9DId4xS5_oDhoh5bMxjVuE25ervMeP2ivtaSpyEuh0-CABbnVLmvIqg--Lp0J3yaY7RL01BMyEj5btYREE_8eb825e1.mp4
+
+========== Upload Summary ==========
+[SUCCESS] IMG_2805.JPG -> /manus-storage/IMG_2805_23f2860d.JPG
+[SUCCESS] IMG_2806.JPG -> /manus-storage/IMG_2806_4e3d3b63.JPG
+[SUCCESS] IMG_2807.JPG -> /manus-storage/IMG_2807_a3ddbf1c.JPG
+[SUCCESS] IMG_2808.JPG -> /manus-storage/IMG_2808_1b52c13b.JPG
+[SUCCESS] IMG_2809.JPG -> /manus-storage/IMG_2809_8293606f.JPG
+[SUCCESS] IMG_2810.JPG -> /manus-storage/IMG_2810_8ad577a8.JPG
+[SUCCESS] 01-torreznos-producto_18s_576x1024.mp4 -> /manus-storage/01-torreznos-producto_18s_576x1024_31f21377.mp4
+[SUCCESS] 02-barra-cerveza-terraza_16s_576x1024.mp4 -> /manus-storage/02-barra-cerveza-terraza_16s_576x1024_31b4ad14.mp4
+[SUCCESS] 03-cocteleria-margaritas_10s_576x1024.mp4 -> /manus-storage/03-cocteleria-margaritas_10s_576x1024_732cd7fe.mp4
+[SUCCESS] 04-desayunos-terraza_24s_576x1024.mp4 -> /manus-storage/04-desayunos-terraza_24s_576x1024_63a6f4ea.mp4
+[SUCCESS] 05-barra-conversacion_9s_576x1024.mp4 -> /manus-storage/05-barra-conversacion_9s_576x1024_3950f3b0.mp4
+[SUCCESS] 06-brindis-ambiente_6s_576x1024.mp4 -> /manus-storage/06-brindis-ambiente_6s_576x1024_469d8b45.mp4
+[SUCCESS] SnapInsta.to_AQNRt28Y1_2Czp2mi9KZCp8FZxwStg7ILw7Rt7-Qt-hRxK0jJ9NWtSuBgWPfRdPTXQIGdi28FqZST5QmDPQZrJyH8y-jTFtr7B6x08U.mp4 -> /manus-storage/SnapInsta.to_AQNRt28Y1_2Czp2mi9KZCp8FZxwStg7ILw7Rt7-Qt-hRxK0jJ9NWtSuBgWPfRdPTXQIGdi28FqZST5QmDPQZrJyH8y-jTFtr7B6x08U_3d8dd09b.mp4
+[SUCCESS] SnapInsta.to_AQNfuM8tO1UNuOl5l9tFUcf_M38Ntcln976y8tLlr0mVYUyZQG_5-MyRKhnHpg2eSMhMszGBMWkmucLQKz-u03o.mp4 -> /manus-storage/SnapInsta.to_AQNfuM8tO1UNuOl5l9tFUcf_M38Ntcln976y8tLlr0mVYUyZQG_5-MyRKhnHpg2eSMhMszGBMWkmucLQKz-u03o_e7e41df5.mp4
+[SUCCESS] SnapInsta.to_AQNvdB-q-94kYDJboOmsGS9Yf-4D9VhZVIU1TLNCPLbQpG8GXfg66n4VHZ4JhcdEbgBuEe5bsxfJtJRwJJHaO7AO_4CXsQGUBFozUpo.mp4 -> /manus-storage/SnapInsta.to_AQNvdB-q-94kYDJboOmsGS9Yf-4D9VhZVIU1TLNCPLbQpG8GXfg66n4VHZ4JhcdEbgBuEe5bsxfJtJRwJJHaO7AO_4CXsQGUBFozUpo_1e599023.mp4
+[SUCCESS] SnapInsta.to_AQOe6GBdzQzxHDaWt31gcMBvY1XuaRhzytC_4S7Ru9HOt_MeIIJ2Lti065GPQLST42O8mUWrdWdvMuMW59P8vh0MpxbOord2J2vAT0Y.mp4 -> /manus-storage/SnapInsta.to_AQOe6GBdzQzxHDaWt31gcMBvY1XuaRhzytC_4S7Ru9HOt_MeIIJ2Lti065GPQLST42O8mUWrdWdvMuMW59P8vh0MpxbOord2J2vAT0Y_33e05695.mp4
+[SUCCESS] SnapInsta.to_AQPbrGpk1TJdHje9QRqZG9DId4xS5_oDhoh5bMxjVuE25ervMeP2ivtaSpyEuh0-CABbnVLmvIqg--Lp0J3yaY7RL01BMyEj5btYREE.mp4 -> /manus-storage/SnapInsta.to_AQPbrGpk1TJdHje9QRqZG9DId4xS5_oDhoh5bMxjVuE25ervMeP2ivtaSpyEuh0-CABbnVLmvIqg--Lp0J3yaY7RL01BMyEj5btYREE_8eb825e1.mp4
+=====================================
+Total: 17, Success: 17, Failed: 0

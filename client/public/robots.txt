@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# El dominio canónico y el sitemap se añadirán al publicar o vincular el dominio final.

@@ -1,0 +1,28 @@
+Uploading file (webdev private): img_2805.webp (size: 199836 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/img_2805_de546078.webp
+Uploading file (webdev private): img_2806.webp (size: 154122 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/img_2806_da954fdb.webp
+Uploading file (webdev private): img_2807.webp (size: 169310 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/img_2807_4847c29e.webp
+Uploading file (webdev private): img_2808.webp (size: 207376 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/img_2808_5dd95037.webp
+Uploading file (webdev private): img_2809.webp (size: 113718 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/img_2809_21a79094.webp
+Uploading file (webdev private): img_2810.webp (size: 211296 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/img_2810_e53d559e.webp
+
+========== Upload Summary ==========
+[SUCCESS] img_2805.webp -> /manus-storage/img_2805_de546078.webp
+[SUCCESS] img_2806.webp -> /manus-storage/img_2806_da954fdb.webp
+[SUCCESS] img_2807.webp -> /manus-storage/img_2807_4847c29e.webp
+[SUCCESS] img_2808.webp -> /manus-storage/img_2808_5dd95037.webp
+[SUCCESS] img_2809.webp -> /manus-storage/img_2809_21a79094.webp
+[SUCCESS] img_2810.webp -> /manus-storage/img_2810_e53d559e.webp
+=====================================
+Total: 6, Success: 6, Failed: 0
